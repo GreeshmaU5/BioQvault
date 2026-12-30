@@ -1,0 +1,23 @@
+indexes 
+{
+  "owner_bid": ["bio_1", "bio_2", "bio_3", "bio_4", "bio_5", "bio_6", "bio_7"],
+  "keywords": ["health", "record", "vault"]
+}
+{
+  "owner_bid": ["bio_1", "bio_2", "bio_3", "bio_4", "bio_5", "bio_6", "bio_7"],
+  "keywords": ["lab", "report", "billing"]
+}
+
+searches
+{
+  "user_bid": ["bio_1", "bio_2", "bio_3", "bio_4", "x_5", "x_6", "x_7"],
+  "keywords": ["health", "record", "vault"]
+}
+{
+  "user_bid": ["bio_1", "bio_2", "bio_3", "bio_4", "x_5", "x_6", "x_7"],
+  "keywords": ["audit", "invoice"]
+}
+{
+  "user_bid": ["bio_1", "bio_2", "x_3", "x_4", "x_5", "x_6", "x_7"],
+  "keywords": ["health", "record", "vault"]
+}
